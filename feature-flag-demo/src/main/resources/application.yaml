@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: feature-flag-demo
+
+feature-flags:
+  newMessageEnabled: true
+  messageType: friendly
